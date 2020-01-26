@@ -19,6 +19,7 @@ Need Statement:Agriculture has been the the backbone of the nation. unethical ag
 |6.What type of cutting tool will be used|		|nylon thread||function|
 |2. How many seeds should it leave at once?|	|One||Function|	
 |15. Whether the bot should work on single type of soil ?|	|No|	
+|storage capacity of machine||300 gm to 500 gm||constrain|
 Observations from Lit.Survey	Requirements
 1.Client would like to carry it	The weight of system should not exceed 3Kg.
 2.Farmers and Gardeners both use it	It should work in fields as well as gardens.
