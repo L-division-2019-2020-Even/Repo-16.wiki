@@ -26,7 +26,7 @@
 |14.||Which type of seeds can be sown by machine?||Can be modified if needed||Constraint|
 |15.||How will it level soil over seed?||There will be a lever to level the ground||Function|
 |16.||How should machine work ?||It should make hole followed by seed dropping and soil covering in a row||Function|
-|17.||Should the machine be able to detect the obstacles in the way||Yes||Function|   
+|17.||Should the machine be able to detect the obstacles in the way?||Yes||Function|   
 **Requirement table from survey**
 |**SI no**||**Observations from Lit.Survey**||**Requirements**|
 |1.||Client would like to carry it||	The weight of system should not exceed 5Kg.|
