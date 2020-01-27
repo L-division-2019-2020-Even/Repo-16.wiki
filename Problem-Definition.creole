@@ -1,0 +1,85 @@
+                                          **Problem Definition**
+
+**Need Statement**:Agriculture has been the the backbone of the nation. unethical agricultural practices have resulted in the production of poor, unhealthy food crops. India ranks 143rd among the the 188 countries in the world health index and is definitely not a matter of pride. The process of seed sowing has been very exhausting for farmers and making the work more tiresome. this field requires automation so that the amount of human intervention is reduced and the process takes place more fast paced and more ethical manner. Here we design and manufacture a bot which is fully automated and contributes to a larger good. We mainly keep in mind that any unskilled uneducated farmer should be able to operate the bot.
+
+**Topic**:Seed sowing and grass cutting bot
+
+**Client**: KLE Tech
+
+**Users**: Farmers and Gardeners(Age Group: Adults)
+
+|**SI no**||Questions such as..|	|Answers|	|This Question helps the designer to|
+|1.||Where is the machine used(garden or farm)?|	|Both|	| Objective|
+|2.||Which age group of persons should be able to use it?||15 and above||Objective|	
+|3.||What are the other additional features expected?|	|Soil leveling||Function|	
+|4.||What should be the dimensions of machine ?|	|1.5ft x 1.5ft x 1ft(length x width x height)|	| Constrain|
+|5.||What should be the weight of machine?|	|3kg|	|Constrain|
+|6.||What should be the cost of machine?|	|4000 rs|	|Constrain|
+|7.||How many hours should it work in one charge?|	|3 Hours| |Objective|	
+|8.||What should be the excavation depth and width?|	|Adjustable|	|Objective|
+|9.||What type of cutting tool will be used|		|Nylon thread or steel blade||Function|
+|10.|| How many seeds should it leave at once?|	|One||Function|	
+|11.|| Whether the bot should work on single type of soil ?|	|No|	|Objective|
+|12.||What will be the storage capacity of machine?||300 gm to 500 gm||Constrain||
+|13.||Will the machine be fully automatic or semi automatic?||Semi automatic||Function|
+|14.||Which type of seeds can be sown by machine?||Can be modified if needed||Constrain|
+|15.||How will it level soil over seed?||There will be a lever to level the ground||Function|
+|16.||How should machine work ?||It should make hole followed by seed dropping and soil covering in a row||Function|
+|17.||Should the machine be able to detect the obstacles in the way||Yes||Function|   
+**Requirement table from survey**
+|**SI no**||**Observations from Lit.Survey**||**Requirements**|
+|1.||Client would like to carry it||	The weight of system should not exceed 3Kg.|
+|2.||Farmers and Gardeners both use it|	|It should work in fields as well as gardens.|
+|3.||The device must be offered at an affordable price|	|The cost should not exceed Rs.4000|
+|4.||It should work for seamlessly for longer hours	||It should work for a minimum of 3hrs.|
+|5.||Saftey from cutting tool||There is a safety guard for cutting tool |
+
+**Client's Objectives**
+
+It should be user friendly.
+
+It should be easy to carry and light weight.
+
+It should be safe.
+
+It should sow seeds and cut grass properly.
+
+It can be modified according to need.
+
+**Problem Statement 1.1**
+
+There is a need to build a user friendly, light weight and portable, durable, safe, quick seed sowing and grass cutting robot.
+
+**List of constraints**
+
+Cost must should be less than or equal to Rs.4000
+
+Minimum working hours must be 3 hours.
+
+It should release one seed at once.
+
+Types of seed sown by machine.
+
+
+**Problem Statement 1.2**
+
+There is a need to build a seed sowing and grass cutting robot that is, user friendly, light weight and portable, durable, safe, quick, which costs less than Rs.4000 and works for 3 hours at minimum.
+
+**List of functions**
+
+Motion of robot.
+
+Storing of seed.
+
+Excavation of soil.
+
+Releasing of seed in soil one by one.
+
+Covering seed by soil.
+
+Cutting of grass. 
+
+**Problem Statement 1.3**
+Design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water and also cut grass. The bot is user friendly, portable and light weight(less than 5kg). It must be safe and shock-proof. It should sow seeds with agility. It should cost less than Rs.4000 and work at a stretch for 3 hours.
+
+
