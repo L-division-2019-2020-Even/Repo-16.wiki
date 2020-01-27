@@ -52,7 +52,7 @@ There is a need to build a user friendly, light weight and portable, durable, sa
 
 **List of constraints**
 
-Cost must should be less than or equal to Rs.4000
+Cost must should be less than or equal to Rs.6000
 
 Minimum working hours must be 3 hours.
 
@@ -63,7 +63,7 @@ Types of seed sown by machine.
 
 **Problem Statement 1.2**
 
-There is a need to build a seed sowing and grass cutting robot that is, user friendly, light weight and portable, durable, safe, quick, which costs less than Rs.4000 and works for 3 hours at minimum.
+There is a need to build a seed sowing and grass cutting robot that is, user friendly, light weight and portable, durable, safe, quick, which costs less than Rs.6000 and works for 3 hours at minimum.
 
 **List of functions**
 
@@ -75,11 +75,11 @@ Excavation of soil.
 
 Releasing of seed in soil one by one.
 
-Covering seed by soil.
+Covering the seed by soil.
 
 Cutting of grass. 
 
 **Problem Statement 1.3**
-Design a bot which facilitates farmers and gardeners to sow seeds by excavating 2 to 3 inches deep, cover them with soil and water and also cut grass. The bot is user friendly, portable and light weight(less than 5kg). It must be safe and shock-proof. It should sow seeds with agility. It should cost less than Rs.4000 and work at a stretch for 3 hours.
+Design a bot which facilitates farmers and gardeners to sow seeds by excavating 1 to 1.5 inches deep, cover them with soil  and also cut grass. The bot is user friendly, portable and light weight(less than 5kg). It must be safe and shock-proof. It should sow seeds with agility. It should cost less than Rs.6000 and work at a stretch for 3 hours.
 
 
