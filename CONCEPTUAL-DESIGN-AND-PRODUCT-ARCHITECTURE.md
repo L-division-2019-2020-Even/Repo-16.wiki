@@ -94,6 +94,5 @@ Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 ||||||||||
 ||||||||||
 
-
 **SELECTED DESIGN **
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/11898e69-8b3e-4965-9c59-88ec2beb9ab7.jpeg?raw=true)
