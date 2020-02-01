@@ -69,6 +69,8 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 
 ![](https://camo.githubusercontent.com/5dbc1674bc9afa45fdcae5588e134311d1ce6767/68747470733a2f2f342e696d696d672e636f6d2f64617461342f43542f50572f4d592d393630363732392f64632d6d6f746f722d36302d72706d2d353030783530302e6a7067)
 
+![](https://www.roboelements.com/wp-content/uploads/2018/10/Proximity-infrared-sensor-Module-Obstacle-detector-IR-sensor-for-Arduino.jpg)
+
 
 
 **References**
