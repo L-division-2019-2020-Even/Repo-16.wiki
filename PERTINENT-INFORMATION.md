@@ -64,6 +64,16 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 
 **References**
 
+https://www.azosensors.com/article.aspx?ArticleID=339
+
+https://en.wikipedia.org/wiki/Motor_controller
+
+https://www.semanticscholar.org>paper
+
+https://en.m.wikipedia.org
+
+https://www.electricaleasy.com
+
 https://www.arduino.cc/en/guide/introduction
 
 https://en.wikipedia.org/wiki/Motor_controller
