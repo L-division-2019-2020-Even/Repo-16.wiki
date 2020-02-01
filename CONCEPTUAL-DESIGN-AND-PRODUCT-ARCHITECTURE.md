@@ -1,6 +1,7 @@
 **ESTABLISHING FUNCTIONS**
 
 SL.NO.|FUNCTIONS|
+--|-----------------------------------------------------------------------------------------------------------------------|
 1|Indicate process initiation and completion|
 2|Machine On/Off indication|
 ||3||Storage facility for seeds||
