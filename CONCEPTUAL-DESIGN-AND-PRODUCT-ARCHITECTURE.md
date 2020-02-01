@@ -30,14 +30,14 @@ SL.NO.|FUNCTIONS|
 **WEIGHTAGE TO OBJECTIVES**
 Sl.No.|Objectives|Weightages|
 --|------------------------------------------------------------|--|
-1|||
-2|||
-3|||
-4|||
-5|||
-6|||
-7|||
-8|||
+1|  |   |
+2|  |   |
+3|  |   |
+4|  |   |
+5|  |   |
+6|  |   |
+7|  |   |
+8|  |   |
 
 **PUGH CHART**
 ||Objectives||Concept 1||Concept 2||Concept 3||Concept 4||
