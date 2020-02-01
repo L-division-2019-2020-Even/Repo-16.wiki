@@ -13,7 +13,7 @@ In this multipurpose seeding machine equipment consists of rectangular shaped co
 **1. Solar operated automatic seed sowing machine**
 
 The real power required for machine equipment depends on the resistance to the movement of it. Even now,in our country 98% of the contemporary machines use the power by burning of fossil fuels to run IC engines or external combustion engines. This evident has led to widespread air,water and noise pollution and most importantly has led to are alistic energy crisis in the near future. Now the approach of this project is to develop the machine to minimize the working cost and also to reduce the time for digging and seed sowing operation by utilizing solar energy to run the robotic machine. In this machine solar panel is used to capture solar energy and then it is converted into electrical energy which in turn is used to charge 12V battery, which then gives the necessary power to a shunt wound DC motor.
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQU0KIUqcNHwfb8oQzjgKPFe1Fx5q7ZUjWVq9gBjOwD0yuTsQoY)
 
 
 **2. Automatic seed sowing machine**
@@ -29,7 +29,7 @@ Sowing is the most important process in farming. It is a very tiring and time co
 
 This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.These robots are used to reduce human intervention, ensuring proper irrigation and efficient utilization of resources.
 These robots are mainly useful in automated weed control, usage of fertilizers based on soil condition, soil sensors for drip irrigation in rain feed areas.
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQU0KIUqcNHwfb8oQzjgKPFe1Fx5q7ZUjWVq9gBjOwD0yuTsQoY)
+![](https://camo.githubusercontent.com/f99a24e725c7dbf7d91f7b1f031aef7905444c44/68747470733a2f2f692e7974696d672e636f6d2f76692f342d326e3473414a616d732f6d617872657364656661756c742e6a7067)
 
 
 
