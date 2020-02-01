@@ -1,0 +1,13 @@
+**ESTABLISHING FUNCTIONS**
+
+||SL.NO.|| FUNCTIONS||
+||1||Storage facility for seeds||
+||2||Release the seeds one after the other||
+||||check the seed availability||
+
+||3||Dig the hole for the seed to be sown||
+||||Level the soil after the seed is sown||
+||||Move forward at regulated speed||
+||||Control the movement of the machine||
+||||Motor should rotate at a good speed||
+
