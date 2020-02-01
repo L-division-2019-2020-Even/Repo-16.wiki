@@ -21,9 +21,6 @@ SL.NO.|FUNCTIONS|
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(5).png)
 
 **FUNCTION CLUSTERING**
-![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Doc1.docx)
-
-
 
 
 **CONCEPT SELECTION**
