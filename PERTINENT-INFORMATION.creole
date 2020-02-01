@@ -50,19 +50,33 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 ||13.CUTTER||
 
 **References**
+
 https://www.arduino.cc/en/guide/introduction
+
 https://en.wikipedia.org/wiki/Motor_controller
+
 http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
+
 http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html
+
 https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg
+
 https://nevonprojects.com/automatic-seed-sowing-robot/
+
 https://camo.githubusercontent.com
+
 https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg
+
 https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png
+
 https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg
+
 https://i.ytimg.com/vi/o0zjkCtv1LM/hqdefault.jpg
+
 http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400
+
 https://www.robomart.com/blog/wp-content/uploads/2015/10/SKU026931_4-300x300.jpg
+
 https://www.instructables.com/id/Seed-Spreading-Robot/#imadeits
 
 
