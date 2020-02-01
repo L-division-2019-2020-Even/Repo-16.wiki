@@ -56,6 +56,7 @@ Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |||||
 
 **JUSTIFICATION**
+
 Concepts|Objectives|Score Given|Justification|
 ------------|----------------------------------------|---|--------------------------------------------------------------|
 Concept 1||||
