@@ -4,17 +4,17 @@ SL.NO.|FUNCTIONS|
 --|-----------------------------------------------------------------------------------------------------------------------|
 1|Indicate process initiation and completion|
 2|Machine On/Off indication|
-||3||Storage facility for seeds||
-||4||Release the seeds one after the other||
-||5||check the seed availability||
-||6||Release one seed at a time||
-||7||Dig the hole for the seed to be sown||
-||8||Level the soil after the seed is sown||
-||9||Move forward and backward at regulated speed||
-||10||Control the movement of the machine||
-||11||Motor should rotate at a good speed||
-||12||Sense and indicate the obstacles the machine comes through||
-||13||Machine should be able to change the direction||
+3||Storage facility for seeds||
+4|Release the seeds one after the other|
+5|check the seed availability|
+6|Release one seed at a time|
+7|Dig the hole for the seed to be sown|
+8|Level the soil after the seed is sown|
+9|Move forward and backward at regulated speed|
+10|Control the movement of the machine|
+11|Motor should rotate at a good speed|
+12|Sense and indicate the obstacles the machine comes through|
+13|Machine should be able to change the direction|
 
 
 
