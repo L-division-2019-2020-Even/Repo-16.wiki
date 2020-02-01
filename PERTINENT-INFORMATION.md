@@ -62,6 +62,12 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 ||4||Motor Controller[electronic]||selects and regulates the speed, regulates or limits the torque, and protects against overloads and faults.||https://en.wikipedia.org/wiki/Motor_controller||
 ||5||Sensors [electronic]||mainly used to detect obstacles in the path of its motion||https://www.azosensors.com/article.aspx?ArticleID=339||
 
+![](https://camo.githubusercontent.com/937e81005763d15232a57b7facb898a3748a80de/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f332f33382f41726475696e6f5f556e6f5f2d5f52332e6a70672f32323070782d41726475696e6f5f556e6f5f2d5f52332e6a7067)
+
+![](https://camo.githubusercontent.com/5dbc1674bc9afa45fdcae5588e134311d1ce6767/68747470733a2f2f342e696d696d672e636f6d2f64617461342f43542f50572f4d592d393630363732392f64632d6d6f746f722d36302d72706d2d353030783530302e6a7067)
+
+
+
 **References**
 
 https://www.arduino.cc/en/guide/introduction
