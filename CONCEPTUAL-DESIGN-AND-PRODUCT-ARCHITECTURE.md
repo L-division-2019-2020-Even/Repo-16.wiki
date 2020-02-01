@@ -28,6 +28,7 @@ SL.NO.|FUNCTIONS|
 **CONCEPT SELECTION**
 
 **WEIGHTAGE TO OBJECTIVES**
+
 Sl.No.|Objectives|Weightages|
 --|------------------------------------------------------------|--|
 1|  |   |
