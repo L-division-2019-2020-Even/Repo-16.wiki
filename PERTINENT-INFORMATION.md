@@ -47,6 +47,8 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 
 **Information Collected from various resources**
 
+![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/master/Screenshot%20(15).png)
+
 
 ![](https://camo.githubusercontent.com/937e81005763d15232a57b7facb898a3748a80de/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f332f33382f41726475696e6f5f556e6f5f2d5f52332e6a70672f32323070782d41726475696e6f5f556e6f5f2d5f52332e6a7067)
 
