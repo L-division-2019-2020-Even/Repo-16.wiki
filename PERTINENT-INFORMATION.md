@@ -42,19 +42,8 @@ This equipment consists of cylindrical shape container in which the seeds can fi
 
 **COMPONENTS AND SUB COMPONENTS USED IN SEED SOWING MACHINE**
 
-||1.DC MOTORS||
-||2.SHAFT||
-||3.BEARINGS||
-||4.IR SENSOR||
-||5.MOUNTS||
-||6.CONTAINER||
-||7.FUNNELS||
-||8.WHEELS||
-||9.SUPPORTING FRAME||
-||10.JOINTS & FIXTURES||
-||11.SCREWS||
-||12.ROBOT CHASSIS||
-||13.CUTTER||
+![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/master/Screenshot%20(13).png)
+
 
 **Information Collected from various resources**
 
