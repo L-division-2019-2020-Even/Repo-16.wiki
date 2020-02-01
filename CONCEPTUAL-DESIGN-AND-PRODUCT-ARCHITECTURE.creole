@@ -9,7 +9,7 @@
 ||6||Release one seed at a time||
 ||7||Dig the hole for the seed to be sown||
 ||8||Level the soil after the seed is sown||
-||9||Move forward at regulated speed||
+||9||Move forward and backward at regulated speed||
 ||10||Control the movement of the machine||
 ||11||Motor should rotate at a good speed||
 ||12||Sense and indicate the obstacles the machine comes through||
