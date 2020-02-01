@@ -19,6 +19,7 @@ The real power required for machine equipment depends on the resistance to the m
 **2. Automatic seed sowing machine**
 
 Automated seed sowing machine contains micro controller, sensors, motor driving circuit, sowing mechanism and motors. In our project ,we use the IR sensor module to count the number of rotations of the wheel. From this count of rotation we can cover a specific distance and it will send the signal to the micro controller. Then the micro controller activates the seed sowing mechanism and it sow the seed. The plough and sand cover operations are done as the machine moves forward.
+![](https://camo.githubusercontent.com/0471c3f02282e5c6eca8b11a83bbecc2cedd3d12/68747470733a2f2f6e65766f6e70726f6a656374732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f31312f736565642d736f77696e672d726f626f742e6a7067)
 
 **3. Automatic seed sowing robot**
 
@@ -28,6 +29,7 @@ Sowing is the most important process in farming. It is a very tiring and time co
 
 This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.These robots are used to reduce human intervention, ensuring proper irrigation and efficient utilization of resources.
 These robots are mainly useful in automated weed control, usage of fertilizers based on soil condition, soil sensors for drip irrigation in rain feed areas.
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQU0KIUqcNHwfb8oQzjgKPFe1Fx5q7ZUjWVq9gBjOwD0yuTsQoY)
 
 
 
