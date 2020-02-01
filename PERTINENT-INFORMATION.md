@@ -34,20 +34,34 @@ These robots are mainly useful in automated weed control, usage of fertilizers b
 This equipment consists of cylindrical shape container in which the seeds can fill. The capacity of this container is up to 10 kg to 12 kg. The container is attached on the four wheeled carrier assembly. The wheels made up with polymer material, container having a metering plate with easily fasinable with Allen keys, metering plate rotate in container, bottom of the container having a two hole and metering plate has number of holes depend on size of seed. The plate will rotate in container when the bottom holes of container and meter plate hole coincide seeds will flow through pipe to soil. Here the metering plate gets rotating motion by bevel gear assembly and the bevel gears get the motion by rear wheels with the help chain and sprocket assembly. The working principle of this machine is very simple and requires only one man to operate. It is a double row-seeding device suitable for sowing different crops. Seeding is accomplished by just pushing the device in a already established furrow. The sowing operation is to put the seed in desired depth and seed to seed spacing, when the machine is pushed, with the help of metering plate the seeds are feed in to the ground at correct rate and distance. Here the metering plate rotates in anticlockwise direction and which get a rotating motion with the help of rear wheels connected through chain sprocket, chain and bevel gear assembly. The arrangement made in such a way that we can control the depth of sowing. With the help of this machine the farmers can save lot of labor cost
 
 **COMPONENTS AND SUB COMPONENTS USED IN SEED SOWING MACHINE**
-1.DC MOTORS
-2.SHAFT
-3.BEARINGS
-4.IR SENSOR
-5.MOUNTS
-6.CONTAINER
-7.FUNNELS
-8.WHEELS
-9.SUPPORTING FRAME
-10.JOINTS & FIXTURES
-11.SCREWS
-12.ROBOT CHASSIS
-13.CUTTER
+||1.DC MOTORS||
+||2.SHAFT||
+||3.BEARINGS||
+||4.IR SENSOR||
+||5.MOUNTS||
+||6.CONTAINER||
+||7.FUNNELS||
+||8.WHEELS||
+||9.SUPPORTING FRAME||
+||10.JOINTS & FIXTURES||
+||11.SCREWS||
+||12.ROBOT CHASSIS||
+||13.CUTTER||
 
+**References**
+https://www.arduino.cc/en/guide/introduction
+https://en.wikipedia.org/wiki/Motor_controller
+http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
+http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html
+https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg
+https://nevonprojects.com/automatic-seed-sowing-robot/
+https://camo.githubusercontent.com
+https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg
+https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png
+https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg
+https://i.ytimg.com/vi/o0zjkCtv1LM/hqdefault.jpg
+http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400
+https://www.robomart.com/blog/wp-content/uploads/2015/10/SKU026931_4-300x300.jpg
 https://www.instructables.com/id/Seed-Spreading-Robot/#imadeits
 
 
