@@ -43,7 +43,7 @@ SL.NO.|FUNCTIONS|
 
 **Concept 4**
 
-
+![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/6c1c31c9a65d8d0fb3e447781238fe76736eb484/11898e69-8b3e-4965-9c59-88ec2beb9ab7.jpeg)
 
 **CONCEPT SELECTION**
 
