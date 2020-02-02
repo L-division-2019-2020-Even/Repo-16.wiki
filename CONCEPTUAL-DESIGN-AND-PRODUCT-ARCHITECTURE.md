@@ -35,6 +35,10 @@ SL.NO.|FUNCTIONS|
 
 **Concept 2**
 
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/b2f56f91ef3ef903c1253a5bd0f07040a3bdced4/54263f74-cf06-41c6-bf58-8e1c3ea46f16.jpeg?raw=true)
+
+**Concept 3**
+
 
 **CONCEPT SELECTION**
 
