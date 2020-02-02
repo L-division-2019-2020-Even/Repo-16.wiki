@@ -59,43 +59,35 @@ Total|||18|-10|32
 **JUSTIFICATION**
 
 Concepts|Objectives|Score Given|Justification|
-------------|----------------------------------------|---|--------------------------------------------------------------|
-Concept 1||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-Concept 2||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-Concept 3||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-Concept 4||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+------------|------------------|------------------|-------------------|
+|Concept 1||||
+||Safety|Datum||
+||Semiautomatic|Datum||
+||Ease of Use|Datum||
+||Probablity|Datum||
+||Use of Standard Parts|Datum||
+||Cost|Datum||
+|Concept 2||||
+||Safety|0||
+||Semiautomatic|0||
+||Ease of Use|+||
+||Portability|+||
+||Use of Standard Parts|+||
+||Cost|0||
+|Concept 3||||
+||Safety|0||
+||Semiautomatic|-||
+||Ease of Use|-||
+||Portability|+||
+||Use of Standard Parts|-||
+||Cost|+||
+|Concept 4||||
+||Safety|+||
+||Semiautomatic|++||
+||Ease of Use|+||
+||Portability|-||
+||Use of Standard Parts|++||
+||Cost|-||
 
-SELECTED DESIGN 
+**SELECTED DESIGN** 
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/11898e69-8b3e-4965-9c59-88ec2beb9ab7.jpeg?raw=true)
