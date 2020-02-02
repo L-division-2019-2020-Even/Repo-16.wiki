@@ -35,30 +35,26 @@ SL.NO.|FUNCTIONS|
 
 Sl.No.|Objectives|Weightages|
 --|------------------------------------------------------------|--|
-1|  |   |
-2|  |   |
-3|  |   |
-4|  |   |
-5|  |   |
-6|  |   |
-7|  |   |
-8|  |   |
+1| Safety | 9 |
+2|Semiautomatic  | 8  |
+3| Ease of Use | 7  |
+4| Portability | 6  |
+5| Use of Standard Parts | 5  |
+6|Cost  |  4 |
 
 **PUGH CHART**
 
-Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
---------------------------|---------------------|--------------------|---------------------|------------------------|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+--------------------------|-----------|----------|--------------------|---------------------|------------------------|
+Safety|9|Datum|0|0|+
+Semiautomatic|8|Datum|0|-|++
+Ease of Use|7|Datum|+|-|+
+Portability|6|Datum|+|+|-
+Use of Standard Parts|5|Datum|+|-|++
+Cost|4|Datum|0|+|-
++Score|||18|10|42
+-Score|||0|20|10
+Total|||18|-10|32
 
 **JUSTIFICATION**
 
