@@ -21,7 +21,7 @@
 |9.||What type of cutting tool will be used|		|Nylon thread or steel blade||Function|
 |10.|| How many seeds should it leave at once?|	|One||Function|	
 |11.|| Whether the bot should work on single type of soil ?|	|No|	|Objective|
-|12.||What will be the storage capacity of machine?||300 gm to 500 gm||Constraint||
+|12.||What will be the storage capacity of machine?||300 gm to 500 gm||Constraint|
 |13.||Will the machine be fully automatic or semi automatic?||Semi automatic||Function|
 |14.||Which type of seeds can be sown by machine?||Can be modified if needed||Constraint|
 |15.||How will it level soil over seed?||There will be a lever to level the ground||Function|
