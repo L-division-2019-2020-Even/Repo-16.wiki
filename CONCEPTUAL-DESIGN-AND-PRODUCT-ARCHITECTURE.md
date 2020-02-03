@@ -106,7 +106,7 @@ Concepts|Objectives|Score Given|Justification|
 ||Semiautomatic|0|Direction cannot be changed as such|
 ||Ease of Use|-|No depth adjusters are used to control the digging of soil|
 ||Portability/Weight|+|simple structure and light weight|
-||Use of Standard Parts|+||
+||Use of Standard Parts|+|Conveyor belt being used for delay mechanism |
 ||Cost|0|Use of belt drive is cheap as in concept 1|
 |Concept 3||||
 ||Safety|0|Use of chain drive is unsafe therefore it is equally unsafe as concept 1|
