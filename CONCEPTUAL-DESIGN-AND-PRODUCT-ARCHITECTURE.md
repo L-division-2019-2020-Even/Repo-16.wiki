@@ -54,7 +54,7 @@ Sl.No.|Objectives|Weightages|
 1| Safety | 9 |
 2|Semiautomatic  | 8  |
 3| Ease of Use | 7  |
-4| Portability | 6  |
+4| Portability/Weight | 6  |
 5| Use of Standard Parts | 5  |
 6|Cost  |  4 |
 
@@ -64,13 +64,13 @@ Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 --------------------------|-----------|----------|--------------------|---------------------|------------------------|
 Safety|9|Datum|0|0|+
 Semiautomatic|8|Datum|0|-|++
-Ease of Use|7|Datum|+|-|+
-Portability|6|Datum|+|+|-
-Use of Standard Parts|5|Datum|+|-|++
+Ease of Use|7|Datum|-|-|+
+Portability/weight|6|Datum|+|+|-
+Use of Standard Parts|5|Datum|-|-|++
 Cost|4|Datum|0|+|-
-+Score|||18|10|42
--Score|||0|20|10
-Total|||18|-10|32
++Score|||6|10|42
+-Score|||12|20|10
+Total|||-6|-10|32
 
 **JUSTIFICATION**
 
@@ -84,26 +84,26 @@ Concepts|Objectives|Score Given|Justification|
 ||Use of Standard Parts|Datum||
 ||Cost|Datum||
 |Concept 2||||
-||Safety|0||
+||Safety|0|Use of Belt drive is unsafe therefore it is equally unsafe as concept 1|
 ||Semiautomatic|0||
-||Ease of Use|+||
-||Portability|+||
+||Ease of Use|-|No depth adjusters are used to control the digging of soil|
+||Portability/Weight|+|simple structure and light weight|
 ||Use of Standard Parts|+||
-||Cost|0||
+||Cost|0|Use of belt drive is cheap as in concept 1|
 |Concept 3||||
-||Safety|0||
+||Safety|0|Use of chain drive is unsafe therefore it is equally unsafe as concept 1|
 ||Semiautomatic|-||
-||Ease of Use|-||
-||Portability|+||
+||Ease of Use|-|No depth adjusters are used to control the digging of soil|
+||Portability/Weight|+|simple structure and light weight|
 ||Use of Standard Parts|-||
-||Cost|+||
+||Cost|+|use of chain drive is very cheap|
 |Concept 4||||
-||Safety|+||
+||Safety|+|Use of wheels is safer than chain or belt drive|
 ||Semiautomatic|++||
-||Ease of Use|+||
-||Portability|-||
+||Ease of Use|+|Concentric plates are used to select the different sizes of seeds|
+||Portability/Weight|-|Complex structure and quite large weight|
 ||Use of Standard Parts|++||
-||Cost|-||
+||Cost|-|Because of use of lot of motors it is expensive|
 
 **SELECTED DESIGN** 
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/11898e69-8b3e-4965-9c59-88ec2beb9ab7.jpeg?raw=true)
