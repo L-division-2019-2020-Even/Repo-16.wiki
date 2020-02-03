@@ -1,5 +1,5 @@
 **ESTABLISHING FUNCTIONS**
-
+--------------------------------------------------------------------------------------------------------------------------
 SL.NO.|FUNCTIONS|
 --|-----------------------------------------------------------------------------------------------------------------------------------------|
 1|Indicate process initiation and completion|
@@ -17,19 +17,20 @@ SL.NO.|FUNCTIONS|
 13|Machine should be able to change the direction|
 
 **CREATING FUNCTION TREE**
-
+--------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(5).png)
 
 **FUNCTION CLUSTERING**
+--------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(7).png)
 
 **MORPHOLOGICAL CHART**
-
+--------------------------------------------------------------------------------------------------------------------------
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/master/Screenshot%20(24).png)
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/master/Screenshot%20(25).png)
 
-**Concept Generation**
-
+**CONCEPT GENERATION**
+-------------------------------------------------------------------------------------------------------------------------
 **Concept 1**
 -------------------------------------------------------------------------------------------------------------------------
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/6c1c31c9a65d8d0fb3e447781238fe76736eb484/b2b620b1-6b91-4c69-afe6-36ee497d8e90.jpeg)
