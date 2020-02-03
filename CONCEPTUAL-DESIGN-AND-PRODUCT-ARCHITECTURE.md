@@ -40,8 +40,7 @@ SL.NO.|FUNCTIONS|
 -Depth adjuster is used for soil excavation. 
  
 **Concept 2**
-
-![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/b2f56f91ef3ef903c1253a5bd0f07040a3bdced4/54263f74-cf06-41c6-bf58-8e1c3ea46f16.jpeg?raw=true)
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/WhatsApp%20Image%202020-02-03%20at%2012.23.44%20PM%20(2).jpeg)  
 
 -Conveyor belt is used for seed dispensing.
 
