@@ -31,6 +31,7 @@ SL.NO.|FUNCTIONS|
 **Concept Generation**
 
 **Concept 1**
+-------------------------------------------------------------------------------------------------------------------------
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/6c1c31c9a65d8d0fb3e447781238fe76736eb484/b2b620b1-6b91-4c69-afe6-36ee497d8e90.jpeg)
 
 -Rotating Disk is used as delay mechanism.
@@ -40,6 +41,7 @@ SL.NO.|FUNCTIONS|
 -Depth adjuster is used for soil excavation. 
  
 **Concept 2**
+--------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/WhatsApp%20Image%202020-02-03%20at%2012.23.44%20PM%20(2).jpeg)  
 
 -Conveyor belt is used for seed dispensing.
@@ -47,13 +49,13 @@ SL.NO.|FUNCTIONS|
 -Process is controlled by blue-tooth mechanism.
 
 **Concept 3**
-
+--------------------------------------------------------------------------------------------------------------------------
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/6c1c31c9a65d8d0fb3e447781238fe76736eb484/e3944c7e-1994-4335-87d1-5e882ff02d30.jpeg)
 
 -Using single motor both motion and seed dispensing is controlled.
 
 **Concept 4**
-
+--------------------------------------------------------------------------------------------------------------------------
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/6c1c31c9a65d8d0fb3e447781238fe76736eb484/11898e69-8b3e-4965-9c59-88ec2beb9ab7.jpeg)
 
 -Seeds are easily dispensed by different sizes of concentric plates depending upon the diameter of the seeds.
