@@ -63,14 +63,14 @@ Sl.No.|Objectives|Weightages|
 Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 --------------------------|-----------|----------|--------------------|---------------------|------------------------|
 Safety|9|Datum|0|0|+
-Semiautomatic|8|Datum|0|-|++
+Semiautomatic|8|Datum|0|-|+
 Ease of Use|7|Datum|-|-|+
 Portability/weight|6|Datum|+|+|-
 Use of Standard Parts|5|Datum|-|-|++
 Cost|4|Datum|0|+|-
-+Score|||6|10|42
++Score|||6|10|36
 -Score|||12|20|10
-Total|||-6|-10|32
+Total|||-6|-10|26
 
 **JUSTIFICATION**
 
@@ -85,24 +85,24 @@ Concepts|Objectives|Score Given|Justification|
 ||Cost|Datum||
 |Concept 2||||
 ||Safety|0|Use of Belt drive is unsafe therefore it is equally unsafe as concept 1|
-||Semiautomatic|0||
+||Semiautomatic|0|Direction cannot be changed as such|
 ||Ease of Use|-|No depth adjusters are used to control the digging of soil|
 ||Portability/Weight|+|simple structure and light weight|
 ||Use of Standard Parts|+||
 ||Cost|0|Use of belt drive is cheap as in concept 1|
 |Concept 3||||
 ||Safety|0|Use of chain drive is unsafe therefore it is equally unsafe as concept 1|
-||Semiautomatic|-||
+||Semiautomatic|-|There is no control and co-ordination in the direction aspects|
 ||Ease of Use|-|No depth adjusters are used to control the digging of soil|
 ||Portability/Weight|+|simple structure and light weight|
-||Use of Standard Parts|-||
+||Use of Standard Parts|-|Chain drive facilitates only to and fro motion|
 ||Cost|+|use of chain drive is very cheap|
 |Concept 4||||
 ||Safety|+|Use of wheels is safer than chain or belt drive|
-||Semiautomatic|++||
+||Semiautomatic|+|Direction control is possible in this model|
 ||Ease of Use|+|Concentric plates are used to select the different sizes of seeds|
 ||Portability/Weight|-|Complex structure and quite large weight|
-||Use of Standard Parts|++||
+||Use of Standard Parts|++|Motors are used to control the motion|
 ||Cost|-|Because of use of lot of motors it is expensive|
 
 **SELECTED DESIGN** 
