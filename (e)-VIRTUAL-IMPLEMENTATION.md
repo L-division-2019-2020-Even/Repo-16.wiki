@@ -7,7 +7,7 @@
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
 1|Wheel|Rubber||4|
-2|DC motor|||4|
+2|DC motor||100 rpm|4|
 3|Arduino|||1|
 4|Clamp||||
 5|Nuts||||
@@ -44,7 +44,7 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
-1|DC motor|||1|
+1|DC motor||100 rpm|1|
 2|Funnel|||1|
 3|Blade|||1|
 4|Nuts||||
