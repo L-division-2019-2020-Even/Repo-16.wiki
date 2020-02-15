@@ -6,9 +6,9 @@
 
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
-1|||||
-2|||||
-3|||||
+1|Wheel|Rubber||4|
+2|DC motor|||4|
+3|Arduino|||1|
 4|||||
 5|||||
 6|||||
@@ -25,8 +25,8 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
-1|||||
-2|||||
+1|IR sensor|||1|
+2|Arduino|||1|
 3|||||
 4|||||
 5|||||
@@ -44,9 +44,9 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
-1|||||
-2|||||
-3|||||
+1|DC motor|||1|
+2|Funnel|||1|
+3|Blade|||1|
 4|||||
 5|||||
 6|||||
