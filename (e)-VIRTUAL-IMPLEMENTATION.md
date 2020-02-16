@@ -3,7 +3,7 @@
 **3D-MODEL**
 ----------------------------------------------------------------------------------------------------------------------------
 **BILL OF MATERIALS**
-
+--------------------------------------------------------------------------------------------------------------------------
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
 1|Wheel|Rubber|...|4|
@@ -52,7 +52,7 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 5|Bolts|...|3 mm 4 mm|...|
 6|Clamps|...|8 cm|4|
 7|Seed storage|plastic|10-8-6 cm cube|...|
-8|cocentric plate|arcylic|different seed size|...|
+8|concentric plate|acrylic|different seed size|...|
 9|pipe|plastic|13 cm|...|
 ----------------------------------------------------------------------------------------------------------------------------
 **FLOW CHART**
