@@ -1,4 +1,4 @@
-**SUBSYSTEM-1:MOTION**
+**SUBSYSTEM-1:MOTIOn**
 ----------------------------------------------------------------------------------------------------------------------------
 **3D-MODEL**
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(7).png)
