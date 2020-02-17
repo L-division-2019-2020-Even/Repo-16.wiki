@@ -26,8 +26,8 @@ SL.NO.|FUNCTIONS|
 **MORPHOLOGICAL CHART**
 --------------------------------------------------------------------------------------------------------------------------
 
-![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/master/Screenshot%20(24).png)
-![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-16/master/Screenshot%20(25).png)
+
+
 
 **CONCEPT GENERATION**
 --------------------------------------------------------------------------------------------------------------------------
