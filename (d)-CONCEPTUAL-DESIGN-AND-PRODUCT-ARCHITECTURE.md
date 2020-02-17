@@ -22,11 +22,12 @@ SL.NO.|FUNCTIONS|
 **FUNCTION CLUSTERING**
 --------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(7).png)
+**Morphological chart**
 
-**MORPHOLOGICAL CHART**
---------------------------------------------------------------------------------------------------------------------------
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(10).png)
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(12).png)
+
 
 
 **CONCEPT GENERATION**
