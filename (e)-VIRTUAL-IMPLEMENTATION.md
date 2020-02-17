@@ -20,7 +20,9 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 ----------------------------------------------------------------------------------------------------------------------------
 **FLOW CHART**
 
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(31).png)
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/motion%20flow%20chart.png)
+
 ----------------------------------------------------------------------------------------------------------------------------
 **CIRCUIT DIAGRAM**
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/circuit%20motion.png)
