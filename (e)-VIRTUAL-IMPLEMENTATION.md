@@ -19,7 +19,7 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 10|base|foam board|...|1|
 ----------------------------------------------------------------------------------------------------------------------------
 **FLOW CHART**
-![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(17).png)
+
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/motion%20flow%20chart.png)
 ----------------------------------------------------------------------------------------------------------------------------
 **CIRCUIT DIAGRAM**
