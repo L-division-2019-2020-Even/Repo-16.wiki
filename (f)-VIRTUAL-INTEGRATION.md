@@ -10,6 +10,8 @@
 **FLOW CHART**
 ----------------------------------------------------------------------------------------------------------------------------
 
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(38).png)
+
 **BILL OF MATERIALS**
 --------------------------------------------------------------------------------------------------------------------------
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
