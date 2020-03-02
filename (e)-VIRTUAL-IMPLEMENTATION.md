@@ -70,8 +70,8 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 7|Seed storage|plastic|10-8-6 cm cube|...|
 8|concentric plate|acrylic|different seed size|...|
 9|pipe|plastic|13 cm|...|
-10|Excavator|Metal|...|...|
-11|Leveler|Metal|....|...|
+10|Excavator|Metal|...|2|
+11|Leveler|Metal|....|2|
 ----------------------------------------------------------------------------------------------------------------------------
 **FLOW CHART**
 ----------------------------------------------------------------------------------------------------------------------------
