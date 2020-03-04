@@ -9,8 +9,8 @@
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Final_Circuit.png)
 **FLOW CHART**
 ----------------------------------------------------------------------------------------------------------------------------
-![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(40).png)
-![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/Screenshot%20(38).png)
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/stateflow1.png)
+
 
 **BILL OF MATERIALS**
 --------------------------------------------------------------------------------------------------------------------------
