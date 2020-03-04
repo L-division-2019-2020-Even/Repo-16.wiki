@@ -33,3 +33,6 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 15|pipe|plastic|13 cm|3|
 16|Excavator|Metal|...|2|
 17|Leveler|Metal|...|2|
+18|IR sensor|...|2|
+19|Bluetooth control|....|1|
+20|LED's|....|4|
