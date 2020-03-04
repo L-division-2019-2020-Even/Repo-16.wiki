@@ -37,3 +37,7 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 19|Bluetooth serial module|...|HC - 05|1|
 20|LED's|...|...|4|
 21|DC motor|...|12V 500 rpm|1|
+
+**Motor sizing**
+---------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/photo_2020-03-04_21-24-42.jpg)
