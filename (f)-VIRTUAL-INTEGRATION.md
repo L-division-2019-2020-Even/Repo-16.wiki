@@ -17,19 +17,19 @@
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
 1|Wheel|Rubber|...|4|
-2|DC motor|...|12 V 100 rpm|4|
+2|DC motor|...|12 V 100 rpm|5|
 3|Micro controller|Arduino mega|AT2560|1|
 4|Nuts|Metal|3 mm 4 mm|...|
 5|Bolts|Metal|3 mm 4 mm|...|
 6|Clamps|Metal|8 cm|4|
-7|Relay module||2 channel|1|
+7|Relay module||2 channel|5|
 8|wires|...|male to male and female to male and female to female|...|
-9|bread board|...|...|...|
+9|bread board|...|...|2|
 10|base|foam board|...|1|
 11|Funnel|plastic|...|3|
 12|Blade|stainless steel|...|1|
-13|Seed storage|plastic|10-8-6 cm cube|...|
-14|concentric plate|acrylic|different seed size|...|
-15|pipe|plastic|13 cm|...|
+13|Seed storage|plastic|10-8-6 cm cube|3|
+14|concentric plate|acrylic|different seed size|3|
+15|pipe|plastic|13 cm|3|
 16|Excavator|Metal|...|2|
 17|Leveler|Metal|...|2|
