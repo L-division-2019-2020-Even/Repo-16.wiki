@@ -17,7 +17,7 @@
 SL NO.|Part name|Material with which part is made|Part description|Quantity|
 --|-----------------|---------------------|-------------------------------------|------|
 1|Wheel|Rubber|...|4|
-2|DC motor|...|12 V 30 rpm|5|
+2|DC motor|...|12 V 30 rpm|2|
 3|Micro controller|Arduino mega|AT2560|1|
 4|Nuts|Metal|3 mm 4 mm|...|
 5|Bolts|Metal|3 mm 4 mm|...|
@@ -36,3 +36,4 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 18|IR Obstacle Avoidance Sensor|...|...|2|
 19|Bluetooth serial module|...|HC - 05|1|
 20|LED's|...|...|4|
+21|DC motor|...|12V 500 rpm|1|
