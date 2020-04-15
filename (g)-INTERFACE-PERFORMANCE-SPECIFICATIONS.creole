@@ -28,8 +28,7 @@
 
 | MOTION | Obstacle Detection | Seed Sowing |
 | Material interaction|  -  |  -  |
-| Data interaction |  Specifications: 
-1. |  Specifications: |
+| Data interaction |  Specifications: If obstacle detected, then the motion of the bot stops |  Specifications: |
 | Spatial interaction |  Specifications: |  Specifications: | 
 
 
