@@ -1,10 +1,10 @@
-*DIFFERENT SUB-SYSTEMS IDENTIFIED**
+**DIFFERENT SUB-SYSTEMS IDENTIFIED**
 ---------------------------------------------------------------------------------------------------------------------------
-1. Motion
+//1. Motion//
 
-2. Obstacle detection
+//2. Obstacle Detection//
 
-3. seed sowing
+//3. Seed Sowing//
 
 --------------------------------------------------------------------------------------------------------------------------
 | MOTION | Obstacle Detection | Seed Sowing |
