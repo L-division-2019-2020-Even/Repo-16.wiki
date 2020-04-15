@@ -1,4 +1,4 @@
-**Different sub-systems identified**
+*DIFFERENT SUB-SYSTEMS IDENTIFIED**
 ---------------------------------------------------------------------------------------------------------------------------
 1. Motion
 
@@ -7,38 +7,38 @@
 3. seed sowing
 
 --------------------------------------------------------------------------------------------------------------------------
-| Motion | Obstacle Detection | Seed Sowing |
+| MOTION | Obstacle Detection | Seed Sowing |
 | Material interaction| NO | NO |
 | Data interaction | YES | YES |
 | Spatial interaction | YES | YES |
 
 
-| Obstacle Detection | Motion | Seed Sowing |
-| Material interaction| YES | YES |
+| OBSTACLE DETECTION | Motion | Seed Sowing |
+| Material interaction| NO | NO |
 | Data interaction | YES | YES |
 | Spatial interaction | YES | NO | 
 
 
-| Seed Sowing | Motion | Obstacle Detection | 
-| Material interaction| YES | YES |
+| SEED SOWING | Motion | Obstacle Detection | 
+| Material interaction| YES | NO |
 | Data interaction | YES | YES |
 | Spatial interaction | YES | YES | 
 
 --------------------------------------------------------------------------------------------------------------------------
 
-| Motion | Obstacle Detection | Seed Sowing |
-| Material interaction|  | |
-| Data interaction |  |  |
-| Spatial interaction | 
+| MOTION | Obstacle Detection | Seed Sowing |
+| Material interaction|  -  |  -  |
+| Data interaction |  Specifications: 
+1. |  Specifications: |
+| Spatial interaction |  Specifications: |  Specifications: | 
 
 
-| Obstacle Detection | Motion | Seed Sowing |
-| Material interaction| | |
-| Data interaction |  |  |
-| Spatial interaction |
+| OBSTACLE DETECTION | Motion | Seed Sowing |
+| Material interaction| -  |  - |
+| Data interaction |  Specifications: |  Specifications: |
+| Spatial interaction |  Specifications: |  -  | 
 
-
-| Seed Sowing | Motion | Obstacle Detection | 
-| Material interaction| |  |
-| Data interaction |  |  |
-| Spatial interaction |  
+| SEED SOWING | Motion | Obstacle Detection | 
+| Material interaction| Specifications:  |  -  |
+| Data interaction |  Specifications: |  Specifications: |
+| Spatial interaction |  Specifications: |  Specifications: | 
