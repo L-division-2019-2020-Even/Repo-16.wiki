@@ -1,0 +1,44 @@
+**Different sub-systems identified**
+---------------------------------------------------------------------------------------------------------------------------
+1. Motion
+
+2. Obstacle detection
+
+3. seed sowing
+
+--------------------------------------------------------------------------------------------------------------------------
+| Motion | Obstacle Detection | Seed Sowing |
+| Material interaction| NO | NO |
+| Data interaction | YES | YES |
+| Spatial interaction | YES | YES |
+
+
+| Obstacle Detection | Motion | Seed Sowing |
+| Material interaction| YES | YES |
+| Data interaction | YES | YES |
+| Spatial interaction | YES | NO | 
+
+
+| Seed Sowing | Motion | Obstacle Detection | 
+| Material interaction| YES | YES |
+| Data interaction | YES | YES |
+| Spatial interaction | YES | YES | 
+
+--------------------------------------------------------------------------------------------------------------------------
+
+| Motion | Obstacle Detection | Seed Sowing |
+| Material interaction|  | |
+| Data interaction |  |  |
+| Spatial interaction | 
+
+
+| Obstacle Detection | Motion | Seed Sowing |
+| Material interaction| | |
+| Data interaction |  |  |
+| Spatial interaction |
+
+
+| Seed Sowing | Motion | Obstacle Detection | 
+| Material interaction| |  |
+| Data interaction |  |  |
+| Spatial interaction |  
