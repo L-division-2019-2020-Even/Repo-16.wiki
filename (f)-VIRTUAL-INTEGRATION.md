@@ -40,4 +40,3 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 
 **Motor sizing**
 ---------------------------------------------------------------------------------------------------------------------------
-![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/photo_2020-03-04_21-24-42.jpg)
