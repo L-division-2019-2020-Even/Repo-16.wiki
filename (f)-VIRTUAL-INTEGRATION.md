@@ -41,5 +41,8 @@ SL NO.|Part name|Material with which part is made|Part description|Quantity|
 **Motor sizing**
 ---------------------------------------------------------------------------------------------------------------------------
 ![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/photo_2020-04-18_14-47-46.jpg)
+
+
 **Battery sizing**
 --------------------------------------------------------------------------------------------------------------------------
+![](https://github.com/L-division-2019-2020-Even/Repo-16/blob/master/photo_2020-04-18_14-48-13.jpg)
